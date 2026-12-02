@@ -12,9 +12,20 @@ Skills that teach coding agents (Claude Code, Cursor, Codex and others that read
 npx skills add brandexa-hq/skills
 ```
 
+In Claude Code you can also use the plugin marketplace:
+
+```bash
+/plugin marketplace add brandexa-hq/skills
+/plugin install brandexa@brandexa
+```
+
 Or copy `skills/brandexa-ai-visibility` into your agent's skills folder. On claude.ai, zip that folder and upload it under Settings, Skills.
 
 To let the skill read your tracked data, connect Brandexa over MCP: `https://www.brandexa.com/api/mcp`.
+
+## Issues and contributions
+
+Open an issue or a pull request in this repository. Changes to the workflow should cite a primary source in `references/evidence.md`.
 
 ## License
 

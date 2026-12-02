@@ -1,0 +1,15 @@
+{
+  "name": "brandexa",
+  "description": "Brandexa agent skills for AI visibility work.",
+  "owner": { "name": "Brandexa", "url": "https://www.brandexa.com" },
+  "plugins": [
+    {
+      "name": "brandexa",
+      "source": "./",
+      "description": "Measure, diagnose and fix how AI assistants mention, cite and describe your brand. Reads tracked data when Brandexa is connected over MCP.",
+      "version": "1.0.0",
+      "category": "marketing",
+      "keywords": ["ai-visibility", "geo", "seo", "citations", "mcp"]
+    }
+  ]
+}

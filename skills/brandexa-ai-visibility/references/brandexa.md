@@ -35,7 +35,7 @@ Tool names in this skill are bare (`get_analytics`). They belong to the server r
 `brandexa`, so their full names are `brandexa:get_analytics` and so on. If the user registered the server
 under another name, use that prefix instead.
 
-Other clients (Cursor, VS Code, ChatGPT, and others): <https://www.brandexa.com/docs/api/mcp?ref=brandexa-skill>.
+Other clients (Cursor, VS Code, ChatGPT, and others): <https://www.brandexa.com/developers/mcp?ref=brandexa-skill>.
 
 **REST.** Base URL `https://www.brandexa.com/api/v1`, with the same Bearer token. OpenAPI:
 <https://www.brandexa.com/api/v1/openapi.json>.
