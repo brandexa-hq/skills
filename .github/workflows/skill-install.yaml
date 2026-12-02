@@ -1,0 +1,20 @@
+name: Skill install check
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 9 * * 1"
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install from this checkout
+        run: ./scripts/check-skill-install.sh "$GITHUB_WORKSPACE"
+      - name: Install from GitHub
+        if: github.event_name != 'pull_request'
+        run: ./scripts/check-skill-install.sh brandexa-hq/skills

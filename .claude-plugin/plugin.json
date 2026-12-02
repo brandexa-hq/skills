@@ -1,0 +1,9 @@
+{
+  "name": "brandexa",
+  "description": "Brandexa agent skills: an evidence-based AI visibility workflow for coding agents.",
+  "version": "1.0.0",
+  "author": { "name": "Brandexa", "url": "https://www.brandexa.com" },
+  "homepage": "https://www.brandexa.com/developers/skill",
+  "repository": "https://github.com/brandexa-hq/skills",
+  "license": "MIT"
+}
